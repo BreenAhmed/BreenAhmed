@@ -42,7 +42,7 @@ from bilingual marketing sites to point-of-sale and inventory platforms.
 | [**GoalChii Sports**](https://github.com/BreenAhmed/goalchii-clothing-store-website) | Sportswear store with inventory-by-size, accounting and WhatsApp orders | PHP · MySQL |
 | [**Brezzo**](https://github.com/BreenAhmed/brezzo-tech-company-website) | Company website on a custom PHP MVC framework, EN/AR | PHP · GSAP · Three.js |
 | [**CU Cafe Digital Menu**](https://github.com/BreenAhmed/cu-cafe-menu) | Bilingual QR menu with instant search and admin · [live](https://cumenu.com) | PHP 8 · MySQL |
-| [**Salon Exclusive**](https://github.com/BreenAhmed/salonexclusive-salon-website) | Salon & product-line website with blog, orders and inquiries | PHP · SCSS |
+| [**Salon Exclusive**](https://github.com/BreenAhmed/salonexclusive-salon-website) | Salon & product-line website with blog, orders and inquiries · [live](https://salonexclusive.no) | PHP · SCSS |
 | [**Sozvin**](https://github.com/BreenAhmed/sozvin-women-clothing-store-website) | Women's fashion storefront with collections, galleries and videos | PHP · MySQL |
 | [**Tegelwerk**](https://github.com/BreenAhmed/tegelwerk-tile-services-company-website) | English/Dutch site for a tile installation company · [live](https://tegelwerk.co) | PHP · MySQL |
 
