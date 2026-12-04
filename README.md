@@ -38,7 +38,7 @@ from bilingual marketing sites to point-of-sale and inventory platforms.
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
-| [**CU Cafe Management System**](https://github.com/BreenAhmed/cu-cafe-manegement-system) | POS, kitchen display, tables, inventory with recipes, accounting & reports — Arabic RTL | Laravel 13 · Tailwind · Reverb |
+| [**CU Cafe Management System**](https://github.com/BreenAhmed/cu-cafe-management-system) | POS, kitchen display, tables, inventory with recipes, accounting & reports — Arabic RTL | Laravel 13 · Tailwind · Reverb |
 | [**Tashawan EXPO**](https://github.com/BreenAhmed/tashawan-exhibitions-platform) | International exhibitions platform + CMS in Kurdish, Arabic & English · [live](https://www.tashawan.net) | PHP · MySQL · Bootstrap |
 | [**GoalChii Sports**](https://github.com/BreenAhmed/goalchii-clothing-store-website) | Sportswear store with inventory-by-size, accounting and WhatsApp orders | PHP · MySQL |
 | [**Brezzo**](https://github.com/BreenAhmed/brezzo-tech-company-website) | Company website on a custom PHP MVC framework, EN/AR · [live](https://www.brezzo.co) | PHP · GSAP · Three.js |
