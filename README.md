@@ -2,13 +2,12 @@
 
 # Hi, I'm Breen 👋
 
-### Software engineer at [Brezzo](https://www.brezzo.co) · Erbil, Iraq
+### Software engineer · Erbil, Iraq
 
 I build websites, online stores and business systems for real companies —
 from bilingual marketing sites to point-of-sale and inventory platforms.
 
-[![Website](https://img.shields.io/badge/Website-brezzo.co-014fb6?style=for-the-badge)](https://www.brezzo.co)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:breenbreen19@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brynmla@gmail.com)
 
 </div>
 
@@ -41,7 +40,7 @@ from bilingual marketing sites to point-of-sale and inventory platforms.
 | [**CU Cafe Management System**](https://github.com/BreenAhmed/cu-cafe-management-system) | POS, kitchen display, tables, inventory with recipes, accounting & reports — Arabic RTL | Laravel 13 · Tailwind · Reverb |
 | [**Tashawan EXPO**](https://github.com/BreenAhmed/tashawan-exhibitions-platform) | International exhibitions platform + CMS in Kurdish, Arabic & English · [live](https://www.tashawan.net) | PHP · MySQL · Bootstrap |
 | [**GoalChii Sports**](https://github.com/BreenAhmed/goalchii-clothing-store-website) | Sportswear store with inventory-by-size, accounting and WhatsApp orders | PHP · MySQL |
-| [**Brezzo**](https://github.com/BreenAhmed/brezzo-tech-company-website) | Company website on a custom PHP MVC framework, EN/AR · [live](https://www.brezzo.co) | PHP · GSAP · Three.js |
+| [**Brezzo**](https://github.com/BreenAhmed/brezzo-tech-company-website) | Company website on a custom PHP MVC framework, EN/AR | PHP · GSAP · Three.js |
 | [**CU Cafe Digital Menu**](https://github.com/BreenAhmed/cu-cafe-menu) | Bilingual QR menu with instant search and admin · [live](https://cumenu.com) | PHP 8 · MySQL |
 | [**Salon Exclusive**](https://github.com/BreenAhmed/salonexclusive-salon-website) | Salon & product-line website with blog, orders and inquiries | PHP · SCSS |
 | [**Sozvin**](https://github.com/BreenAhmed/sozvin-women-clothing-store-website) | Women's fashion storefront with collections, galleries and videos | PHP · MySQL |
@@ -51,6 +50,6 @@ from bilingual marketing sites to point-of-sale and inventory platforms.
 
 <div align="center">
 
-💼 **Need a website or system for your business?** [Email me](mailto:breenbreen19@gmail.com)
+💼 **Need a website or system for your business?** [Email me](mailto:brynmla@gmail.com)
 
 </div>
