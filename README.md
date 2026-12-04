@@ -7,7 +7,7 @@
 I build websites, online stores and business systems for real companies —
 from bilingual marketing sites to point-of-sale and inventory platforms.
 
-[![Website](https://img.shields.io/badge/Website-brezzo.co-014fb6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.brezzo.co)
+[![Website](https://img.shields.io/badge/Website-brezzo.co-014fb6?style=for-the-badge)](https://www.brezzo.co)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:breenbreen19@gmail.com)
 
 </div>
