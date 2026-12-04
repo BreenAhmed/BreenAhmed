@@ -2,7 +2,7 @@
 
 # Hi, I'm Breen 👋
 
-### Software engineer & founder of [Brezzo](https://www.brezzo.co) · Erbil, Iraq
+### Software engineer at [Brezzo](https://www.brezzo.co) · Erbil, Iraq
 
 I build websites, online stores and business systems for real companies —
 from bilingual marketing sites to point-of-sale and inventory platforms.
@@ -51,6 +51,6 @@ from bilingual marketing sites to point-of-sale and inventory platforms.
 
 <div align="center">
 
-💼 **Need a website or system for your business?** Reach out at [brezzo.co](https://www.brezzo.co)
+💼 **Need a website or system for your business?** [Email me](mailto:breenbreen19@gmail.com)
 
 </div>
