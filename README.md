@@ -19,6 +19,8 @@ from bilingual marketing sites to point-of-sale and inventory platforms.
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
@@ -45,6 +47,7 @@ from bilingual marketing sites to point-of-sale and inventory platforms.
 | [**Salon Exclusive**](https://github.com/BreenAhmed/salonexclusive-salon-website) | Salon & product-line website with blog, orders and inquiries · [live](https://salonexclusive.no) | PHP · SCSS |
 | [**Sozvin**](https://github.com/BreenAhmed/sozvin-women-clothing-store-website) | Women's fashion storefront with collections, galleries and videos | PHP · MySQL |
 | [**Tegelwerk**](https://github.com/BreenAhmed/tegelwerk-tile-services-company-website) | English/Dutch site for a tile installation company · [live](https://tegelwerk.co) | PHP · MySQL |
+| [**Macro Tracker**](https://github.com/BreenAhmed/macro-tracker) | Offline-first calorie & macro tracker PWA — installs on your phone, data stays on device | React · TypeScript · Vite |
 
 ---
 
